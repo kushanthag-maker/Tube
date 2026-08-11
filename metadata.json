@@ -1,0 +1,6 @@
+{
+  "name": "XTube",
+  "description": "Full-featured YouTube app clone with videos, shorts, subscriptions, comments, search, playlist management, and AI video intelligence.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
